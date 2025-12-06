@@ -1,9 +1,5 @@
 name: ci
-on:
-  push:
-    branches: [main]
-  pull_request:
-    branches: ['*']
+on: push
 
 permissions:
   contents: read
@@ -11,7 +7,7 @@ permissions:
 
 jobs:
   ci:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
 
     strategy:
       matrix:
